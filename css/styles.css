@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap');
+
+*{
+    font-family: "Saira Semi Condensed", sans-serif;
+}
+
+:root{
+    --anton-sc: "Anton SC", sans-serif;
+    --abril: "Abril Fatface", serif;
+    --black: #000000;
+    --beige: #E1D5B5;
+    --white: #ffffff;
+    --grey:  #efefef;
+}
+
+body{
+    background: var(--grey);
+}
+
+nav{
+    background: transparent;
+    margin-top: 30px;
+}
+
+nav .cont-nav{
+    border-radius: 25px;
+    background-color: var(--black); 
+}
+
+
+nav .cont-nav #navbarNav{
+    width: 100%;
+    height: auto;
+}
+
+nav .cont-nav .navbar-nav{
+    width: 100%;
+    justify-content: space-around;
+    display: flex;              
+    align-items: center;  /*  centra verticalmente los <li> */
+}
+
+nav .cont-nav a{
+    color: var(--white);
+    font-size: 20px;
+    transition: .4s;
+    display: inline-block;   
+}
+
+.nav-link:focus, .nav-link:hover{
+    color: var(--beige);
+    transform: scale(1.1); /* efecto de zoom */
+    background-color: #ffffff21;
+    border-radius: 25px;
+}
+
+nav .cont-nav #logo{
+    font-family: var(--abril);
+    font-weight: 500;
+    font-size: 25px;
+}
+
+nav .cont-nav #logo-mobile{
+    display: none;
+}
+
+
+/* hero */
+
+#titulo-principal{
+    font-family: var(--anton-sc);
+    display: grid;
+}
+#titulo-principal h2{
+    justify-content: space-around;
+    font-size: 80px;
+    font-weight: 900;
+}
+
+
+
+
+
+/* Responsive */
+@media screen and (max-width: 992px) {
+    nav .cont-nav #logo-mobile{
+        display: block;
+        font-family: var(--abril);
+        padding: 0.3em;
+    }
+    nav .cont-nav #logo{
+        display: none;
+    }
+    .navbar-toggler{
+        background: transparent;
+    }
+    .navbar-toggler-icon{
+        width: 1.2em;
+        height: 1.2em;
+        background-image: url("../img/menu2.png");
+    }
+    nav .cont-nav .navbar-nav{
+        display: inline-block;
+    }
+
+    nav .cont-nav .navbar-nav .nav-item{
+        margin: 8px 0;
+    }
+}
