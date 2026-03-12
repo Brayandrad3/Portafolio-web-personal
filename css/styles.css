@@ -20,20 +20,20 @@ body {
     overflow-x: hidden;
 }
 
+/* ==================== NAVBAR ==================== */
 nav {
     background: transparent;
     margin-top: 30px;
 }
 
 nav .cont-nav {
-    border-radius: 25px;
+    border-radius: 50px;
     background-color: var(--black);
+    padding: 1px 40px;
 }
-
 
 nav .cont-nav #navbarNav {
     width: 100%;
-    height: auto;
 }
 
 nav .cont-nav .navbar-nav {
@@ -41,60 +41,56 @@ nav .cont-nav .navbar-nav {
     justify-content: space-around;
     display: flex;
     align-items: center;
-    /*  centra verticalmente los <li> */
 }
 
 nav .cont-nav a {
     color: var(--white);
-    font-size: 20px;
-    transition: .4s;
+    font-size: 18px;
+    transition: .3s;
     display: inline-block;
+    padding: 8px 20px;
 }
 
 .nav-link:focus,
 .nav-link:hover {
-    color: var(--beige);
-    transform: scale(1.1);
-    /* efecto de zoom */
-    background-color: #ffffff21;
+    color: var(--beige) !important;
+    transform: scale(1.05);
+    background-color: rgba(255, 255, 255, 0.1);
     border-radius: 25px;
 }
 
 nav .cont-nav #logo {
     font-family: var(--abril);
     font-weight: 500;
-    font-size: 25px;
+    font-size: 24px;
 }
 
 nav .cont-nav #logo-mobile {
     display: none;
 }
 
+nav a img {
+    width: 40px;
+    height: 40px;
+}
 
-/* hero */
 
-/* --- Contenedor hero: relativo para que los hijos absolute se posicionen respecto a él --- */
+/* ==================== HERO ==================== */
 #hero {
     width: 100%;
-    padding-top: 90px;
-    /* espacio superior para los H2 */
-    padding-bottom: 220px;
-    /* espacio para la imagen que se superpone */
+    padding-top: 60px;
+    padding-bottom: 450px;
     position: relative;
-    /* IMPORTANT: relative, no absolute */
     z-index: 10;
     overflow: visible;
 }
 
-/* contenedor que solo sirve de referencia visual (puedes quitarlo si no lo necesitas) */
 #titulo-principal {
     position: relative;
-    /* referencia para posicion absolute de los títulos */
-    height: 140px;
-    /* alto suficiente para los H2; ajustar según fuente */
+    height: 180px;
+    margin-bottom: 20px;
 }
 
-/* H2s posicionados absolutamente (mismo top) y sin ancho 100% para que no se apilen */
 #h2-title-1,
 #h2-title-2 {
     position: absolute;
@@ -102,56 +98,328 @@ nav .cont-nav #logo-mobile {
     margin: 0;
     padding: 0;
     white-space: nowrap;
-    /* evita salto de línea dentro del texto */
     font-family: var(--anton-sc);
     font-weight: 900;
     color: var(--black);
     z-index: 20;
-    /* que queden por encima/encima según quieras */
     pointer-events: none;
-    /* opcional: evita clicks sobre el texto */
-}
-#h2-title-2{
-    padding-top: 50px;
 }
 
-/* H2 izquierdo y derecho */
 #h2-title-1 {
-    left: 6%;
-    /* separacion desde la izquierda */
+    left: 5%;
     font-size: clamp(48px, 8vw, 120px);
-    /* tamaño reactivo */
-    transform: translateY(0);
-    /* ajuste fino si hace falta */
 }
 
 #h2-title-2 {
     right: 5%;
-    /* separacion desde la derecha */
     font-size: clamp(44px, 7.5vw, 118px);
-    transform: translateY(0);
+    padding-top: 60px;
     text-align: right;
 }
 
-/* Imagen centrada y que se superpone debajo de los títulos */
-#hero img {
+/* Contenedor de imagen hero */
+.hero-image-wrapper {
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
-    top: 200px;
-    /* controla cuánto baja la imagen (ajusta) */
-    width: 44%;
-    /* ajusta al tamaño que quieres */
-    z-index: 30;
-    /* si quieres que la imagen quede por debajo del texto, usar 10 */
-    object-fit: cover;
+    top: 280px;
+    width: 500px;
+    height: 500px;
+    z-index: 25;
 }
 
+#Fodo-hero {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
 
+#Foto-perfil {
+    position: relative;
+    width: 400px;
+    height: 500px;
+    object-fit: cover;
+    object-position: center top;
+    z-index: 2;
+    display: block;
+    margin: 0 auto;
+    transition: filter 0.3s ease;
+    transition: transform 0.3s ease;
+    border-radius: 30px;
+}
 
+#Foto-perfil:hover {
+    filter: grayscale(20%);
+    transform: scale(1.05);
+}
 
+/* Botones del Hero */
+.hero-buttons {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 680px;
+    display: flex;
+    gap: 20px;
+    z-index: 30;
+}
 
-/* Responsive */
+.btn-hero {
+    padding: 15px 40px;
+    background: var(--beige);
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: var(--black);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-hero:hover {
+    background: var(--black);
+    color: var(--beige);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ==================== PERFIL PROFESIONAL ==================== */
+#perfil-profesional {
+    width: 100%;
+    background: var(--black);
+    border-radius: 50px;
+    padding: 80px 60px;
+    margin-top: 100px;
+}
+
+.perfil-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.perfil-content h2 {
+    font-family: var(--anton-sc);
+    font-size: clamp(40px, 5vw, 70px);
+    font-weight: 900;
+    color: var(--white);
+    margin-bottom: 40px;
+    letter-spacing: -1px;
+}
+
+.perfil-content p {
+    color: var(--white);
+    line-height: 1.8;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+/* Imagen de perfil profesional */
+.perfil-image-container {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.perfil-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: filter 0.3s ease;
+    transition: transform 0.3s ease;
+}
+
+.perfil-image-container:hover img {
+    transform: scale(1.05);
+    filter: grayscale(70%);
+}
+
+/* Flecha esquina superior derecha */
+.arrow-link {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: var(--black);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    z-index: 10;
+}
+
+.arrow-link:hover {
+    transform: rotate(45deg) scale(1.1);
+    background: var(--beige);
+}
+
+/* Tag de Experiencia */
+.experiencia-tag {
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+    background: var(--beige);
+    padding: 18px 35px;
+    border-radius: 20px;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--black);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    z-index: 10;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.experiencia-tag:hover {
+    transform: translateX(10px);
+}
+
+.experiencia-tag::after {
+    content: '→';
+    font-size: 30px;
+}
+
+/* Iconos sociales verticales */
+.social-icons-vertical {
+    position: absolute;
+    right: 50px;
+    bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 10;
+}
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--black);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background: var(--beige);
+    transform: scale(1.1);
+}
+
+.social-icon svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+    background: var(--black);
+    border-radius: 50px;
+    margin: 100px auto 30px;
+    padding: 30px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-logo img {
+    width: 250px;
+    height: 250px;
+
+}
+
+.footer-contact {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-input {
+    padding: 15px 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 30px;
+    color: var(--white);
+    font-size: 16px;
+    width: 300px;
+}
+
+.contact-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.send-btn {
+    width: 50px;
+    height: 50px;
+    background: var(--white);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.send-btn:hover {
+    transform: rotate(45deg) scale(1.1);
+    background: var(--beige);
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+    padding-right: 50px;
+}
+
+.footer-bottom {
+    text-align: center;
+    color: var(--black);
+    padding: 30px;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-bottom a {
+    color: var(--black);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom a:hover {
+    color: var(--beige);
+}
+
+/* ==================== RESPONSIVE ==================== */
 @media screen and (max-width: 992px) {
     nav .cont-nav #logo-mobile {
         display: block;
@@ -163,21 +431,100 @@ nav .cont-nav #logo-mobile {
         display: none;
     }
 
-    .navbar-toggler {
-        background: transparent;
-    }
-
     .navbar-toggler-icon {
-        width: 1.2em;
-        height: 1.2em;
-        background-image: url("../img/menu2.png");
+        filter: invert(1);
     }
 
     nav .cont-nav .navbar-nav {
-        display: inline-block;
+        display: block;
     }
 
     nav .cont-nav .navbar-nav .nav-item {
         margin: 8px 0;
+    }
+
+    .hero-image-wrapper {
+        width: 400px;
+        height: 400px;
+    }
+
+    #Fodo-hero {
+        width: 400px;
+        height: 400px;
+    }
+
+    #Foto-perfil {
+        width: 320px;
+        height: 400px;
+    }
+
+    .perfil-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .experiencia-tag {
+        left: 20px;
+        bottom: 20px;
+        font-size: 18px;
+        padding: 12px 25px;
+    }
+
+    .social-icons-vertical {
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .arrow-link {
+        top: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    #h2-title-1,
+    #h2-title-2 {
+        font-size: clamp(32px, 10vw, 60px);
+    }
+
+    .hero-image-wrapper {
+        width: 300px;
+        height: 300px;
+        top: 160px;
+    }
+
+    #Fodo-hero {
+        width: 300px;
+        height: 300px;
+    }
+
+    #Foto-perfil {
+        width: 240px;
+        height: 300px;
+    }
+
+    .hero-buttons {
+        top: 350px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #perfil-profesional {
+        padding: 50px 30px;
+    }
+
+    .perfil-content h2 {
+        font-size: clamp(30px, 8vw, 50px);
+    }
+
+    .contact-input {
+        width: 200px;
     }
 }
