@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 500" preserveAspectRatio="xMidYMid slice">
+  <rect width="200" height="500" fill="#161616"/>
+  <rect x="20" y="60" width="160" height="120" rx="6" fill="#000" stroke="#4caf50" stroke-width="2"/>
+  <text x="30" y="90" font-family="monospace" font-size="12" fill="#4caf50">&lt;div&gt;</text>
+  <text x="40" y="110" font-family="monospace" font-size="12" fill="#4caf50">function()</text>
+  <text x="40" y="130" font-family="monospace" font-size="12" fill="#4caf50">return true;</text>
+  <text x="30" y="150" font-family="monospace" font-size="12" fill="#4caf50">&lt;/div&gt;</text>
+  <rect x="40" y="320" width="120" height="16" rx="8" fill="#666"/>
+</svg>

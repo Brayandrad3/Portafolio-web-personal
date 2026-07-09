@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" preserveAspectRatio="xMidYMid slice">
+  <rect width="500" height="500" fill="#000000"/>
+  <rect x="130" y="150" width="240" height="150" rx="10" fill="none" stroke="#E1D5B5" stroke-width="10"/>
+  <rect x="100" y="310" width="300" height="20" rx="10" fill="#E1D5B5"/>
+  <text x="250" y="220" text-anchor="middle" font-family="monospace" font-size="34" font-weight="700" fill="#E1D5B5">&lt;/&gt;</text>
+  <text x="250" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#E1D5B5" letter-spacing="2">TECNOLOGIA</text>
+</svg>

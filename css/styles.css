@@ -142,18 +142,15 @@ nav a img {
     position: relative;
     width: 400px;
     height: 500px;
-    object-fit: cover;
+    object-fit: contain;
     object-position: center top;
     z-index: 2;
     display: block;
     margin: 0 auto;
-    transition: filter 0.3s ease;
     transition: transform 0.3s ease;
-    border-radius: 30px;
 }
 
 #Foto-perfil:hover {
-    filter: grayscale(20%);
     transform: scale(1.05);
 }
 
@@ -484,6 +481,426 @@ footer {
         right: 20px;
         width: 50px;
         height: 50px;
+    }
+}
+
+/* ==================== SECTION TITLE (shared) ==================== */
+.section-title {
+    font-family: var(--anton-sc);
+    font-size: clamp(40px, 6vw, 80px);
+    font-weight: 900;
+    color: var(--black);
+    text-align: center;
+    margin: 100px 0 60px;
+    letter-spacing: -1px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* ==================== EXPERIENCIA ==================== */
+#experiencia {
+    padding-top: 40px;
+}
+
+.timeline-row {
+    display: grid;
+    grid-template-columns: 1fr 80px 1fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.timeline-text-left h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--black);
+    margin-bottom: 8px;
+}
+
+.timeline-date {
+    font-size: 16px;
+    color: #555;
+}
+
+.timeline-track {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 380px;
+}
+
+.timeline-dot {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--beige);
+    border: 2px solid #00000030;
+    flex-shrink: 0;
+}
+
+.timeline-line {
+    flex: 1;
+    width: 0;
+    border-left: 2px dashed var(--black);
+    margin: 4px 0;
+}
+
+.timeline-text-right h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--black);
+    margin-bottom: 12px;
+}
+
+.timeline-text-right p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* ==================== HABILIDADES ==================== */
+.skills-box {
+    background: var(--black);
+    border-radius: 50px;
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 100px;
+}
+
+.skill-icon {
+    width: 110px;
+    height: 110px;
+    background: #2b2b2b;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.skill-badge:hover .skill-icon {
+    transform: translateY(-8px);
+}
+
+.skill-icon svg {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+}
+
+.skill-icon.skill-js svg {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+/* ==================== HOBBIES ==================== */
+#hobbies {
+    padding-bottom: 60px;
+}
+
+.hobbies-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.hobbies-header .section-title {
+    margin: 0;
+    text-align: left;
+}
+
+.hobbies-text {
+    max-width: 520px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+}
+
+.hobbies-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 280px);
+    gap: 25px;
+}
+
+.hobby-card {
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hobby-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.hobby-card:hover img {
+    transform: scale(1.08);
+}
+
+.hobby-big {
+    grid-column: span 2;
+}
+
+.hobby-medium {
+    grid-column: span 1;
+}
+
+.hobby-small {
+    grid-column: span 1;
+}
+
+.hobby-wide {
+    grid-column: span 2;
+}
+
+/* ==================== PORTAFOLIO ==================== */
+#portafolio {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.portafolio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+}
+
+.portafolio-header .section-title {
+    margin: 0;
+    text-align: left;
+}
+
+.portafolio-text {
+    max-width: 480px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+}
+
+.portafolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.project-card {
+    position: relative;
+    border-radius: 25px;
+    overflow: visible;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.project-tag {
+    background: #8a8a8a;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 18px;
+    padding: 18px 25px;
+    border-radius: 25px 25px 0 0;
+}
+
+.project-image {
+    position: relative;
+    border-radius: 0 0 25px 25px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3.2;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.project-arrow {
+    position: absolute;
+    bottom: -25px;
+    right: 25px;
+    width: 65px;
+    height: 65px;
+    background: var(--beige);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: var(--black);
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+    z-index: 5;
+}
+
+.project-arrow:hover {
+    background: var(--black);
+    color: var(--beige);
+    transform: rotate(45deg) scale(1.1);
+}
+
+/* ==================== ESTUDIOS ==================== */
+#estudios {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.estudios-grid {
+    display: grid;
+    grid-template-columns: 2fr 0.6fr 0.6fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.estudio-main-card {
+    position: relative;
+    background: var(--black);
+    border-radius: 30px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.estudio-main-card h3 {
+    font-family: var(--anton-sc);
+    color: var(--beige);
+    font-size: clamp(24px, 3vw, 32px);
+    max-width: 420px;
+    margin-top: 10px;
+}
+
+.estudio-institution {
+    color: var(--white);
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.estudio-main-card p {
+    color: var(--white);
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 400px;
+}
+
+.estudio-logo {
+    width: 90px;
+    height: 90px;
+    margin-top: 10px;
+}
+
+.estudio-side-card {
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    min-height: 400px;
+}
+
+.estudio-side-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.estudio-arrow {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    background: var(--beige);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: var(--black);
+    text-decoration: none;
+    z-index: 5;
+    transition: all 0.3s ease;
+}
+
+.estudio-main-card .estudio-arrow {
+    left: 25px;
+    right: auto;
+}
+
+.estudio-arrow:hover {
+    background: var(--black);
+    color: var(--beige);
+    transform: rotate(45deg) scale(1.1);
+}
+
+/* ==================== RESPONSIVE (new sections) ==================== */
+@media screen and (max-width: 992px) {
+    .timeline-row {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-track {
+        flex-direction: row;
+        min-height: unset;
+        width: 100%;
+        margin: 20px 0;
+    }
+
+    .timeline-line {
+        flex: 1;
+        height: 0;
+        width: auto;
+        border-left: none;
+        border-top: 2px dashed var(--black);
+        margin: 0 4px;
+    }
+
+    .hobbies-header,
+    .portafolio-header {
+        flex-direction: column;
+    }
+
+    .hobbies-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 220px);
+    }
+
+    .hobby-big,
+    .hobby-wide {
+        grid-column: span 2;
+    }
+
+    .portafolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .estudios-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .estudio-side-card {
+        min-height: 220px;
     }
 }
 

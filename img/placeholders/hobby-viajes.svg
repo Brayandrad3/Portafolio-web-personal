@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" preserveAspectRatio="xMidYMid slice">
+  <rect width="500" height="500" fill="#E1D5B5"/>
+  <path d="M60 400 L200 200 L280 320 L340 250 L440 400 Z" fill="#000000"/>
+  <circle cx="380" cy="140" r="40" fill="#000000"/>
+  <text x="250" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#000000" letter-spacing="2">VIAJES</text>
+</svg>
