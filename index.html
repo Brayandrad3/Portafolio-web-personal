@@ -56,18 +56,28 @@
             </div>
 
             <div class="hero-image-wrapper">
-                <!-- <img id="Fodo-hero" src="img/Ellipse 1.png" alt=""> -->
-                <img id="Foto-perfil" src="img/me-v2.jpeg" alt="Foto del perfil">
+                <img id="Foto-perfil" src="img/me-v2-Photoroom.png" alt="Foto del perfil">
             </div>
 
             <div class="hero-buttons">
                 <a href="assets/CV_Brayan_Andrade.pdf" class="btn-hero" download>
                     CV
-                    <span>⬇</span>
+                    <span class="icon-inline">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 3v12"></path>
+                            <path d="M6 11l6 6 6-6"></path>
+                            <path d="M4 21h16"></path>
+                        </svg>
+                    </span>
                 </a>
                 <a href="https://wa.me/3108968615" class="btn-hero" target="_blank">
                     Contactame
-                    <span>↗</span>
+                    <span class="icon-inline">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17L17 7"></path>
+                            <path d="M7 7h10v10"></path>
+                        </svg>
+                    </span>
                 </a>
             </div>
         </section>
@@ -87,9 +97,20 @@
                 <div class="perfil-image-container">
                     <img src="img/me-v3.jpeg" alt="Brayan Andrade trabajando">
                     
-                    <a href="sobre-mi.html" class="arrow-link">↗</a>
-                    
-                    <a href="sobre-mi.html" class="experiencia-tag">Experiencia</a>
+                    <a href="sobre-mi.html" class="arrow-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17L17 7"></path>
+                            <path d="M7 7h10v10"></path>
+                        </svg>
+                    </a>
+
+                    <a href="sobre-mi.html" class="experiencia-tag">
+                        Experiencia
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14"></path>
+                            <path d="M13 6l6 6-6 6"></path>
+                        </svg>
+                    </a>
                     
                     <div class="social-icons-vertical">
                         <a href="https://github.com/brayandrad3/" target="_blank" class="social-icon">
@@ -119,15 +140,16 @@
             <img src="img/logo-negro.png" alt="">
         </div>
         
-        <div class="footer-contact">
-            <input type="text" class="contact-input" placeholder="Enviar mensaje">
-            <button class="send-btn">
+        <form class="footer-contact" id="contact-form" action="https://formspree.io/f/mwvgpyaz" method="POST">
+            <input type="text" name="message" class="contact-input" placeholder="Enviar mensaje" required>
+            <button type="submit" class="send-btn" aria-label="Enviar mensaje">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <line x1="22" y1="2" x2="11" y2="13"></line>
                     <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
                 </svg>
             </button>
-        </div>
+            <span class="form-status" id="form-status" aria-live="polite"></span>
+        </form>
         
         <div class="footer-social">
             <a href="https://github.com/brayandrad3/" target="_blank" class="social-icon">

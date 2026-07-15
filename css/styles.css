@@ -102,7 +102,14 @@ nav a img {
     font-weight: 900;
     color: var(--black);
     z-index: 20;
-    pointer-events: none;
+    cursor: default;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#h2-title-1:hover,
+#h2-title-2:hover {
+    color: var(--beige);
+    transform: scale(1.04);
 }
 
 #h2-title-1 {
@@ -128,25 +135,16 @@ nav a img {
     z-index: 25;
 }
 
-#Fodo-hero {
-    position: absolute;
-    width: 500px;
-    height: 500px;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
-    z-index: 1;
-}
-
 #Foto-perfil {
     position: relative;
-    width: 400px;
-    height: 500px;
+    width: 100%;
+    height: 100%;
     object-fit: contain;
-    object-position: center top;
+    object-position: center bottom;
     z-index: 2;
     display: block;
     margin: 0 auto;
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.25));
     transition: transform 0.3s ease;
 }
 
@@ -187,6 +185,17 @@ nav a img {
     color: var(--beige);
     transform: translateY(-3px);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.icon-inline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-inline svg {
+    width: 16px;
+    height: 16px;
 }
 
 /* ==================== PERFIL PROFESIONAL ==================== */
@@ -255,12 +264,16 @@ nav a img {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 28px;
     color: var(--black);
     cursor: pointer;
     transition: all 0.3s ease;
     text-decoration: none;
     z-index: 10;
+}
+
+.arrow-link svg {
+    width: 26px;
+    height: 26px;
 }
 
 .arrow-link:hover {
@@ -292,9 +305,10 @@ nav a img {
     transform: translateX(10px);
 }
 
-.experiencia-tag::after {
-    content: '→';
-    font-size: 30px;
+.experiencia-tag svg {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
 }
 
 /* Iconos sociales verticales */
@@ -352,9 +366,33 @@ footer {
 }
 
 .footer-contact {
+    position: relative;
     display: flex;
     align-items: center;
     gap: 15px;
+}
+
+.send-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.form-status {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 8px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+    white-space: nowrap;
+}
+
+.form-status.success {
+    color: var(--beige);
+}
+
+.form-status.error {
+    color: #e07a7a;
 }
 
 .contact-input {
@@ -442,16 +480,6 @@ footer {
 
     .hero-image-wrapper {
         width: 400px;
-        height: 400px;
-    }
-
-    #Fodo-hero {
-        width: 400px;
-        height: 400px;
-    }
-
-    #Foto-perfil {
-        width: 320px;
         height: 400px;
     }
 
@@ -915,16 +943,6 @@ footer {
         width: 300px;
         height: 300px;
         top: 160px;
-    }
-
-    #Fodo-hero {
-        width: 300px;
-        height: 300px;
-    }
-
-    #Foto-perfil {
-        width: 240px;
-        height: 300px;
     }
 
     .hero-buttons {
