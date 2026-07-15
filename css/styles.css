@@ -130,20 +130,21 @@ nav a img {
 
 #Fodo-hero {
     position: absolute;
-    width: 500px;
-    height: 500px;
+    width: 600px;
+    height: auto;
     left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
+    bottom: 60px;
+    transform: translateX(-50%);
     z-index: 1;
+    pointer-events: none;
 }
 
 #Foto-perfil {
     position: relative;
-    width: 400px;
-    height: 500px;
+    width: 100%;
+    height: 100%;
     object-fit: contain;
-    object-position: center top;
+    object-position: center bottom;
     z-index: 2;
     display: block;
     margin: 0 auto;
@@ -187,6 +188,17 @@ nav a img {
     color: var(--beige);
     transform: translateY(-3px);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.icon-inline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-inline svg {
+    width: 16px;
+    height: 16px;
 }
 
 /* ==================== PERFIL PROFESIONAL ==================== */
@@ -255,12 +267,16 @@ nav a img {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 28px;
     color: var(--black);
     cursor: pointer;
     transition: all 0.3s ease;
     text-decoration: none;
     z-index: 10;
+}
+
+.arrow-link svg {
+    width: 26px;
+    height: 26px;
 }
 
 .arrow-link:hover {
@@ -292,9 +308,10 @@ nav a img {
     transform: translateX(10px);
 }
 
-.experiencia-tag::after {
-    content: '→';
-    font-size: 30px;
+.experiencia-tag svg {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
 }
 
 /* Iconos sociales verticales */
@@ -446,13 +463,8 @@ footer {
     }
 
     #Fodo-hero {
-        width: 400px;
-        height: 400px;
-    }
-
-    #Foto-perfil {
-        width: 320px;
-        height: 400px;
+        width: 480px;
+        bottom: 40px;
     }
 
     .perfil-grid {
