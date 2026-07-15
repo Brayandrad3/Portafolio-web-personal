@@ -102,14 +102,7 @@ nav a img {
     font-weight: 900;
     color: var(--black);
     z-index: 20;
-    cursor: default;
-    transition: color 0.3s ease, transform 0.3s ease;
-}
-
-#h2-title-1:hover,
-#h2-title-2:hover {
-    color: var(--beige);
-    transform: scale(1.04);
+    pointer-events: none;
 }
 
 #h2-title-1 {
@@ -135,6 +128,17 @@ nav a img {
     z-index: 25;
 }
 
+#Fodo-hero {
+    position: absolute;
+    width: 600px;
+    height: auto;
+    left: 50%;
+    bottom: 60px;
+    transform: translateX(-50%);
+    z-index: 1;
+    pointer-events: none;
+}
+
 #Foto-perfil {
     position: relative;
     width: 100%;
@@ -144,7 +148,6 @@ nav a img {
     z-index: 2;
     display: block;
     margin: 0 auto;
-    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.25));
     transition: transform 0.3s ease;
 }
 
@@ -366,33 +369,9 @@ footer {
 }
 
 .footer-contact {
-    position: relative;
     display: flex;
     align-items: center;
     gap: 15px;
-}
-
-.send-btn:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
-}
-
-.form-status {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    margin-top: 8px;
-    font-size: 13px;
-    color: rgba(255, 255, 255, 0.7);
-    white-space: nowrap;
-}
-
-.form-status.success {
-    color: var(--beige);
-}
-
-.form-status.error {
-    color: #e07a7a;
 }
 
 .contact-input {
@@ -481,6 +460,11 @@ footer {
     .hero-image-wrapper {
         width: 400px;
         height: 400px;
+    }
+
+    #Fodo-hero {
+        width: 480px;
+        bottom: 40px;
     }
 
     .perfil-grid {
@@ -943,6 +927,16 @@ footer {
         width: 300px;
         height: 300px;
         top: 160px;
+    }
+
+    #Fodo-hero {
+        width: 300px;
+        height: 300px;
+    }
+
+    #Foto-perfil {
+        width: 240px;
+        height: 300px;
     }
 
     .hero-buttons {
