@@ -45,13 +45,38 @@ function crearTarjeta(proyecto) {
 
                 <h3>${proyecto.nombre}</h3>
 
-                <p>${proyecto.descripcion}</p>
+                <div class="project-details">
 
-                <div class="project-tech">
+                    <p>${proyecto.descripcion}</p>
 
-                    ${proyecto.tecnologias
-            .map(t => `<span>${t}</span>`)
-            .join("")}
+                    <div class="project-tech">
+
+                        ${proyecto.tecnologias
+                            .map(tecnologia => `<span>${tecnologia}</span>`)
+                            .join("")}
+
+                    </div>
+
+                    <div class="project-links">
+
+                        <a
+                            href="${proyecto.github}"
+                            target="_blank"
+                            style="background:${proyecto.color};">
+
+                            GitHub
+
+                        </a>
+
+                        <a
+                            href="${proyecto.demo}"
+                            target="_blank">
+
+                            Ver proyecto
+
+                        </a>
+
+                    </div>
 
                 </div>
 

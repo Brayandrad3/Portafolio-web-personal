@@ -1,45 +1,54 @@
 [
-    {
-        "nombre": "Driveways",
-        "tipo": "Website",
-        "imagen": "img/proyectos/driveways.webp",
-        "descripcion": "Sistema web para la gestión de reservas de transporte.",
-        "tecnologias": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "PHP",
-            "MySQL"
-        ],
-        "github": "https://github.com/...",
-        "demo": "https://..."
-    },
 
-    {
-        "nombre": "Coming On Cinema",
-        "tipo": "Landing Page",
-        "imagen": "img/proyectos/cinema.webp",
-        "descripcion": "Landing para una academia de cine.",
-        "tecnologias": [
-            "HTML",
-            "CSS",
-            "Bootstrap"
-        ],
-        "github": "https://github.com/...",
-        "demo": "https://..."
-    },
+{
+    "nombre": "Driveways",
+    "tipo": "Website",
+    "color": "#4F46E5",
+    "imagen": "img/proyectos/driveways.png",
+    "descripcion": "Sistema web para la gestión de reservas de transporte.",
+    "tecnologias": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP",
+        "MySQL"
+    ],
+    "github": "https://github.com/...",
+    "demo": "https://..."
+},
 
-    {
-        "nombre": "Rumbo",
-        "tipo": "Landing Page",
-        "imagen": "img/proyectos/rumbo.webp",
-        "descripcion": "Sitio turístico para viajeros.",
-        "tecnologias": [
-            "HTML",
-            "CSS",
-            "Bootstrap"
-        ],
-        "github": "https://github.com/...",
-        "demo": "https://..."
-    }
+{
+    "nombre": "Driveways",
+    "tipo": "Website",
+    "color": "#4F46E5",
+    "imagen": "img/proyectos/driveways.png",
+    "descripcion": "Sistema web para la gestión de reservas de transporte.",
+    "tecnologias": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP",
+        "MySQL"
+    ],
+    "github": "https://github.com/...",
+    "demo": "https://..."
+},
+
+{
+    "nombre": "Driveways",
+    "tipo": "Website",
+    "color": "#4F46E5",
+    "imagen": "img/proyectos/driveways.png",
+    "descripcion": "Sistema web para la gestión de reservas de transporte.",
+    "tecnologias": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP",
+        "MySQL"
+    ],
+    "github": "https://github.com/...",
+    "demo": "https://..."
+}
+
 ]
