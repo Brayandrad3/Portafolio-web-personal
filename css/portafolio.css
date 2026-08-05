@@ -2,126 +2,192 @@
    PORTAFOLIO
 =========================== */
 
-.carousel-container {
-    width: 100%;
-    overflow: hidden;
-    margin-top: 70px;
-}
+.carousel-container{
 
-.carousel-track {
+    width:100%;
 
-    display: flex;
-    gap: 28px;
+    overflow:hidden;
 
-    align-items: flex-start;
+    margin-top:70px;
 
 }
 
-/* tarjetas */
+.carousel-track{
+
+    display:flex;
+
+    gap:28px;
+
+    align-items:flex-start;
+
+}
+
+/* ===========================
+   TARJETA
+=========================== */
 
 .project-card{
 
-    position: relative;
+    position:relative;
 
-    width: 340px;
-    min-width: 340px;
+    width:340px;
 
-    height: 260px;
+    min-width:340px;
 
-    border-radius: 22px;
+    border-radius:22px;
 
-    overflow: hidden;
-
-    background: #111;
-
-    transition:
-        height .45s ease,
-        box-shadow .35s ease;
+    overflow:visible;
 
     flex-shrink:0;
 
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+
 }
+
 .project-card:hover{
 
-    height:470px;
+    transform:translateY(-8px);
 
-    box-shadow:
-        0 25px 60px rgba(0,0,0,.30);
+    z-index:100;
 
 }
 
-/* imagen */
+/* ===========================
+   IMAGEN
+=========================== */
 
 .project-image{
 
     width:100%;
+
     height:260px;
+
+    overflow:hidden;
+
+    /* border-radius:22px; debe permanecer asi porque de lo contrario se ve feo el disenio*/
 
 }
 
 .project-image img{
 
     width:100%;
+
     height:100%;
+
     object-fit:cover;
+
+    display:block;
 
 }
 
-
-/* etiqueta */
+/* ===========================
+   ETIQUETA
+=========================== */
 
 .project-tag{
 
     position:absolute;
 
-    top:20px;
-    left:20px;
+    top:18px;
 
-    z-index:3;
+    left:18px;
 
-    background:#ffffff;
+    background:#fff;
 
     color:#000;
 
     padding:8px 16px;
 
-    border-radius:50px;
+    border-radius:999px;
 
     font-size:.85rem;
 
     font-weight:600;
 
+    z-index:10;
+
 }
 
-/* informacion */
+/* ===========================
+   FLECHA
+=========================== */
 
-.project-info{
+.project-arrow{
 
     position:absolute;
 
-    left:0;
-    right:0;
-    bottom:0;
+    top:18px;
 
-    padding:22px;
+    right:18px;
 
-    background:#111;
+    width:46px;
 
-    color:white;
+    height:46px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#fff;
+
+    color:#000;
+
+    text-decoration:none;
+
+    font-size:22px;
+
+    transition:.35s;
+
+    z-index:10;
 
 }
 
-/* nombre */
+.project-card:hover .project-arrow{
+
+    transform:rotate(45deg);
+
+}
+
+/* ===========================
+   PANEL NEGRO
+=========================== */
+
+.project-info{
+
+    background:#111;
+
+    color:#fff;
+
+    padding:22px;
+
+    border-radius:0 0 22px 22px;
+
+}
+
+/* ===========================
+   TITULO
+=========================== */
 
 .project-info h3{
 
-    margin-bottom:10px;
+    margin:0;
 
-    font-size:1.5rem;
+    font-size:1.55rem;
 
     font-weight:700;
 
 }
+
+/* ===========================
+   CONTENIDO OCULTO
+=========================== */
+
 .project-details{
 
     max-height:0;
@@ -138,35 +204,36 @@
     margin-top:0;
 
 }
+
 .project-card:hover .project-details{
 
-    max-height:220px;
+    max-height:250px;
 
     opacity:1;
 
-    margin-top:16px;
+    margin-top:18px;
 
 }
 
-/* descripcion */
+/* ===========================
+   DESCRIPCIÓN
+=========================== */
 
 .project-info p{
 
+    margin-bottom:18px;
+
     font-size:.92rem;
+
+    line-height:1.6;
 
     opacity:.85;
 
-    display:-webkit-box;
-
-    -webkit-line-clamp:2;
-
-    -webkit-box-orient:vertical;
-
-    overflow:hidden;
-
 }
 
-/* tecnologias */
+/* ===========================
+   TECNOLOGÍAS
+=========================== */
 
 .project-tech{
 
@@ -176,75 +243,54 @@
 
     gap:8px;
 
-    margin-top:18px;
+    margin-bottom:18px;
 
 }
 
 .project-tech span{
 
-    background:rgba(255,255,255,.15);
-
     padding:6px 12px;
 
-    border-radius:30px;
+    border-radius:999px;
+
+    background:rgba(255,255,255,.12);
 
     font-size:.75rem;
 
-    backdrop-filter:blur(8px);
-
 }
 
-/* flecha */
+/* ===========================
+   BOTONES
+=========================== */
 
-.project-arrow{
-
-    position:absolute;
-
-    top:20px;
-
-    right:20px;
-
-    width:45px;
-
-    height:45px;
-
-    border-radius:50%;
+.project-links{
 
     display:flex;
 
-    align-items:center;
+    gap:12px;
 
-    justify-content:center;
+}
+
+.project-links a{
 
     text-decoration:none;
 
-    background:white;
+    color:white;
 
-    color:black;
+    padding:10px 18px;
 
-    font-size:22px;
+    border-radius:999px;
 
-    z-index:3;
+    border:1px solid rgba(255,255,255,.18);
 
     transition:.3s;
 
 }
 
-/* hover basico */
+.project-links a:hover{
 
+    background:white;
 
-.project-card:hover .project-details{
-
-    max-height:260px;
-
-    opacity:1;
-
-    margin-top:15px;
-
-}
-
-.project-card:hover .project-arrow{
-
-    transform:rotate(45deg);
+    color:#111;
 
 }
