@@ -1,54 +1,111 @@
 [
+    {
+        "nombre": "Driveways",
 
-{
-    "nombre": "Driveways",
-    "tipo": "Website",
-    "color": "#4F46E5",
-    "imagen": "img/proyectos/driveways.png",
-    "descripcion": "Sistema web para la gestión de reservas de transporte.",
-    "tecnologias": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "PHP",
-        "MySQL"
-    ],
-    "github": "https://github.com/...",
-    "demo": "https://..."
-},
+        "tipo": "Website",
 
-{
-    "nombre": "Driveways",
-    "tipo": "Website",
-    "color": "#4F46E5",
-    "imagen": "img/proyectos/driveways.png",
-    "descripcion": "Sistema web para la gestión de reservas de transporte.",
-    "tecnologias": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "PHP",
-        "MySQL"
-    ],
-    "github": "https://github.com/...",
-    "demo": "https://..."
-},
+        "categoria": "Sistema Web",
 
-{
-    "nombre": "Driveways",
-    "tipo": "Website",
-    "color": "#4F46E5",
-    "imagen": "img/proyectos/driveways.png",
-    "descripcion": "Sistema web para la gestión de reservas de transporte.",
-    "tecnologias": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "PHP",
-        "MySQL"
-    ],
-    "github": "https://github.com/...",
-    "demo": "https://..."
-}
+        "anio": "2025",
 
+        "color": "#4F46E5",
+
+        "imagen": "img/proyectos/driveways.png",
+
+        "descripcion": "Sistema web para la gestión de reservas de transporte con autenticación, gestión de usuarios y administración de reservas.",
+
+        "tecnologias": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "PHP",
+            "MySQL"
+        ],
+
+        "github": "https://github.com/...",
+
+        "demo": "https://...",
+
+        "destacado": true,
+
+        "tagBackground": "rgba(20,20,20,.25)",
+
+        "tagColor": "#111111",
+
+        "arrowBackground": "rgba(20,20,20,.25)",
+
+        "arrowColor": "#111111"
+    },
+
+    {
+        "nombre": "Panto",
+
+        "tipo": "Landing Page",
+
+        "categoria": "Frontend",
+
+        "anio": "2024",
+
+        "color": "#FF8A00",
+
+        "imagen": "img/proyectos/panto.png",
+
+        "descripcion": "Landing Page moderna enfocada en la presentación de una marca de mobiliario con diseño responsive y animaciones.",
+
+        "tecnologias": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+
+        "github": "https://github.com/...",
+
+        "demo": "https://...",
+
+        "destacado": false,
+
+        "tagBackground": "rgba(255,255,255,.55)",
+
+        "tagColor": "#ffffff",
+
+        "arrowBackground": "rgba(255,255,255,.55)",
+
+        "arrowColor": "#ffffff"
+    },
+
+    {
+        "nombre": "VetWilling",
+
+        "tipo": "Web Platform",
+
+        "categoria": "Full Stack",
+
+        "anio": "2026",
+
+        "color": "#00A86B",
+
+        "imagen": "img/proyectos/driveways.png",
+
+        "descripcion": "Plataforma para la gestión integral de clínicas veterinarias con administración de pacientes, citas e inventario.",
+
+        "tecnologias": [
+            "Laravel",
+            "Bootstrap",
+            "MySQL"
+        ],
+
+        "github": "https://github.com/...",
+
+        "demo": "https://...",
+
+        "destacado": true,
+
+        "tagBackground": "rgba(0,0,0,.25)",
+
+        "tagColor": "#FFFFFF",
+
+        "arrowBackground": "rgba(0,0,0,.25)",
+
+        "arrowColor": "#FFFFFF"
+    }
 ]
