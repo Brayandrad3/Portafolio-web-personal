@@ -1,9 +1,19 @@
 [
     {
         "nombre": "Driveways",
+
         "tipo": "Website",
-        "imagen": "img/proyectos/driveways.webp",
-        "descripcion": "Sistema web para la gestión de reservas de transporte.",
+
+        "categoria": "Sistema Web",
+
+        "anio": "2025",
+
+        "color": "#4F46E5",
+
+        "imagen": "img/proyectos/driveways.png",
+
+        "descripcion": "Sistema web para la gestión de reservas de transporte con autenticación, gestión de usuarios y administración de reservas.",
+
         "tecnologias": [
             "HTML",
             "CSS",
@@ -11,35 +21,91 @@
             "PHP",
             "MySQL"
         ],
+
         "github": "https://github.com/...",
-        "demo": "https://..."
+
+        "demo": "https://...",
+
+        "destacado": true,
+
+        "tagBackground": "rgba(20,20,20,.25)",
+
+        "tagColor": "#111111",
+
+        "arrowBackground": "rgba(20,20,20,.25)",
+
+        "arrowColor": "#111111"
     },
 
     {
-        "nombre": "Coming On Cinema",
+        "nombre": "Panto",
+
         "tipo": "Landing Page",
-        "imagen": "img/proyectos/cinema.webp",
-        "descripcion": "Landing para una academia de cine.",
+
+        "categoria": "Frontend",
+
+        "anio": "2024",
+
+        "color": "#FF8A00",
+
+        "imagen": "img/proyectos/panto.png",
+
+        "descripcion": "Landing Page moderna enfocada en la presentación de una marca de mobiliario con diseño responsive y animaciones.",
+
         "tecnologias": [
             "HTML",
             "CSS",
-            "Bootstrap"
+            "JavaScript"
         ],
+
         "github": "https://github.com/...",
-        "demo": "https://..."
+
+        "demo": "https://...",
+
+        "destacado": false,
+
+        "tagBackground": "rgba(255,255,255,.55)",
+
+        "tagColor": "#ffffff",
+
+        "arrowBackground": "rgba(255,255,255,.55)",
+
+        "arrowColor": "#ffffff"
     },
 
     {
-        "nombre": "Rumbo",
-        "tipo": "Landing Page",
-        "imagen": "img/proyectos/rumbo.webp",
-        "descripcion": "Sitio turístico para viajeros.",
+        "nombre": "VetWilling",
+
+        "tipo": "Web Platform",
+
+        "categoria": "Full Stack",
+
+        "anio": "2026",
+
+        "color": "#00A86B",
+
+        "imagen": "img/proyectos/driveways.png",
+
+        "descripcion": "Plataforma para la gestión integral de clínicas veterinarias con administración de pacientes, citas e inventario.",
+
         "tecnologias": [
-            "HTML",
-            "CSS",
-            "Bootstrap"
+            "Laravel",
+            "Bootstrap",
+            "MySQL"
         ],
+
         "github": "https://github.com/...",
-        "demo": "https://..."
+
+        "demo": "https://...",
+
+        "destacado": true,
+
+        "tagBackground": "rgba(0,0,0,.25)",
+
+        "tagColor": "#FFFFFF",
+
+        "arrowBackground": "rgba(0,0,0,.25)",
+
+        "arrowColor": "#FFFFFF"
     }
 ]
