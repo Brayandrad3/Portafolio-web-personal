@@ -1,4 +1,6 @@
 const track = document.getElementById("carousel-track");
+const prevBtn = document.getElementById("carousel-prev");
+const nextBtn = document.getElementById("carousel-next");
 
 /* ==========================================
    CARGAR PROYECTOS
@@ -21,6 +23,9 @@ async function cargarProyectos() {
         track.innerHTML = proyectos
             .map(crearTarjeta)
             .join("");
+
+        // El carrusel solo se activa una vez que ya hay tarjetas en el DOM
+        initCarousel();
 
     }
 
@@ -198,6 +203,113 @@ function crearTarjeta(proyecto) {
     </article>
 
     `;
+
+}
+
+/* ==========================================
+   CARRUSEL: BOTONES + SNAP
+========================================== */
+
+function initCarousel() {
+
+    if (!track || !prevBtn || !nextBtn) return;
+
+    // Cuánto se desplaza por click: el ancho de UNA tarjeta + el gap
+    const getScrollAmount = () => {
+
+        const card = track.querySelector(".project-card");
+
+        if (!card) return 300;
+
+        const trackStyles = getComputedStyle(track);
+        const gap = parseFloat(trackStyles.columnGap || trackStyles.gap || 0);
+
+        return card.getBoundingClientRect().width + gap;
+
+    };
+
+    // Activa/desactiva flechas según la posición del scroll
+    const updateButtonsState = () => {
+
+        const maxScroll = track.scrollWidth - track.clientWidth - 2;
+
+        prevBtn.disabled = track.scrollLeft <= 0;
+        nextBtn.disabled = track.scrollLeft >= maxScroll;
+
+    };
+
+    prevBtn.addEventListener("click", () => {
+
+        track.scrollBy({
+            left: -getScrollAmount(),
+            behavior: "smooth"
+        });
+
+    });
+
+    nextBtn.addEventListener("click", () => {
+
+        track.scrollBy({
+            left: getScrollAmount(),
+            behavior: "smooth"
+        });
+
+    });
+
+    track.addEventListener("scroll", updateButtonsState);
+    window.addEventListener("resize", updateButtonsState);
+
+    enableDragScroll(track);
+
+    // Estado inicial de los botones
+    updateButtonsState();
+
+}
+
+/* ==========================================
+   ARRASTRAR CON EL MOUSE (drag to scroll)
+========================================== */
+
+function enableDragScroll(el) {
+
+    let isDown = false;
+    let startX = 0;
+    let scrollStart = 0;
+
+    el.addEventListener("mousedown", (e) => {
+
+        isDown = true;
+
+        el.classList.add("dragging");
+
+        startX = e.pageX - el.offsetLeft;
+        scrollStart = el.scrollLeft;
+
+    });
+
+    const stopDrag = () => {
+
+        isDown = false;
+
+        el.classList.remove("dragging");
+
+    };
+
+    el.addEventListener("mouseleave", stopDrag);
+    el.addEventListener("mouseup", stopDrag);
+
+    el.addEventListener("mousemove", (e) => {
+
+        if (!isDown) return;
+
+        e.preventDefault();
+
+        const x = e.pageX - el.offsetLeft;
+        const walk = (x - startX) * 1.3;
+
+        el.scrollLeft = scrollStart - walk;
+
+    });
 
 }
 
