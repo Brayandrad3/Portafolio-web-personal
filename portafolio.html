@@ -52,6 +52,9 @@
 
     <main class="container">
         <!-- PORTAFOLIO -->
+        <!-- ===== Reemplaza tu sección #portafolio en portafolio.html por esta ===== -->
+
+        <!-- PORTAFOLIO -->
         <section id="portafolio">
             <div class="portafolio-header">
                 <h2 class="section-title">&lt;Portafolio/&gt;</h2>
@@ -61,17 +64,32 @@
                     soluciones funcionales y bien estructuradas.</p>
             </div>
 
-            <div class="carousel-container">
+            <div class="carousel-wrapper">
 
-                <div class="carousel-track" id="carousel-track">
+                <button class="carousel-btn carousel-btn-prev" id="carousel-prev" aria-label="Proyecto anterior">
+                    ←
+                </button>
 
-                    <!-- Las tarjetas serán creadas automáticamente -->
-
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Las tarjetas serán creadas automáticamente por portafolio.js -->
+                    </div>
                 </div>
+
+                <button class="carousel-btn carousel-btn-next" id="carousel-next" aria-label="Siguiente proyecto">
+                    →
+                </button>
 
             </div>
 
         </section>
+
+        <!--
+  ÚNICO CAMBIO REAL en el HTML:
+  el <div class="carousel-container"> ahora está envuelto por
+  <div class="carousel-wrapper"> junto con los dos botones.
+  Todo lo demás de tu portafolio.html se queda exactamente igual.
+-->
 
         <!-- ESTUDIOS -->
         <section id="estudios">
