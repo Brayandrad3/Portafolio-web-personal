@@ -8,23 +8,21 @@
 
         "anio": "2025",
 
-        "color": "#4F46E5",
+        "color": "#fe9d2a",
 
         "imagen": "img/proyectos/driveways.png",
 
-        "descripcion": "Sistema web para la gestión de reservas de transporte con autenticación, gestión de usuarios y administración de reservas.",
+        "descripcion": "Website desarrollada para una empresa dedicada a la renta de vehículos, responsive y con animaciones, con el objetivo de mejorar la presencia en línea y atraer a más clientes.",
 
         "tecnologias": [
             "HTML",
             "CSS",
-            "JavaScript",
-            "PHP",
-            "MySQL"
+            "JavaScript"
         ],
 
-        "github": "https://github.com/...",
+        "github": "https://github.com/Brayandrad3/Brayandrad3-Taller-Practico-WebSite-Responsive-HTML-CSS-Y-JS",
 
-        "demo": "https://...",
+        "demo": "https://brayandrad3.github.io/Brayandrad3-Taller-Practico-WebSite-Responsive-HTML-CSS-Y-JS/",
 
         "destacado": true,
 
@@ -44,9 +42,9 @@
 
         "categoria": "Frontend",
 
-        "anio": "2024",
+        "anio": "2025",
 
-        "color": "#FF8A00",
+        "color": "#e58411",
 
         "imagen": "img/proyectos/panto.png",
 
@@ -58,9 +56,9 @@
             "JavaScript"
         ],
 
-        "github": "https://github.com/...",
+        "github": "https://github.com/Brayandrad3/Taller-Practico-Bootstrap-Landing-Page-Panto",
 
-        "demo": "https://...",
+        "demo": "https://brayandrad3.github.io/Taller-Practico-Bootstrap-Landing-Page-Panto/",
 
         "destacado": false,
 
@@ -82,30 +80,35 @@
 
         "anio": "2026",
 
-        "color": "#00A86B",
+        "color": "#0a932c",
 
-        "imagen": "img/proyectos/driveways.png",
+        "imagen": "img/proyectos/vetwilling.png",
 
         "descripcion": "Plataforma para la gestión integral de clínicas veterinarias con administración de pacientes, citas e inventario.",
 
         "tecnologias": [
-            "Laravel",
+            "PHP",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "xampp",
+            "Hostinger",
             "Bootstrap",
             "MySQL"
         ],
 
-        "github": "https://github.com/...",
+        "github": "https://github.com/WilliamSanchezR/VETWILLING",
 
-        "demo": "https://...",
+        "demo": "https://vetwilling.com/",
 
         "destacado": true,
 
         "tagBackground": "rgba(0,0,0,.25)",
 
-        "tagColor": "#FFFFFF",
+        "tagColor": "#000000",
 
         "arrowBackground": "rgba(0,0,0,.25)",
 
-        "arrowColor": "#FFFFFF"
+        "arrowColor": "#000000"
     }
 ]
